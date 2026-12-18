@@ -59,3 +59,8 @@
 ## Primer siguiente paso
 
 **Bloque R0, autenticación de la tarea y prueba de recuperación controlada.** En paralelo, obtener el video o 2-3 capturas del Reel de referencia para concretar diseño; después desarrollar R2/R3 según la experiencia real que se quiere reproducir.
+
+## Continuidad de recuperación
+Los [requisitos y el protocolo de cierre](recovery-requirements-and-protocol.md)
+registran el siguiente lote y su prueba de aceptación. El diagnóstico de
+conciliación es de solo lectura; no actualiza los registros por cuenta propia.
